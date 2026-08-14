@@ -1,0 +1,19 @@
+<html>
+<head>
+     
+     <title> Details </title>
+</head>
+<body style="background-color: lightseagreen;">
+  
+<form>
+your Name is:<p id="name"></p><br>
+your email is:<p id="Email"></p><br>
+your address is:<p id="address"></p>
+<script>
+       document.getElementById("name").innerHTML=localStorage.getItem("name");
+       document.getElementById("Email").innerHTML=localStorage.getItem("Email");
+       document.getElementById("address").innerHTML=localStorage.getItem("address");
+</script>
+</form>
+</body>
+</html>
